@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋, I'm Dr. Kate Takyi
 
-<!--
-**DrKateCodes/DrKateCodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Lecturer in Computer Science at Kwame Nkrumah University of Science and Technology (KNUST), Ghana.
 
-Here are some ideas to get you started:
+I hold a PhD in Computer Applications, an MSc in Network Technology and Management, and a BSc in Computer Science. My work focuses on advancing research, teaching, and mentorship in computing and STEM education.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Research Interests
+- Machine Learning
+- Data Science
+- Network Security
+- Network Management
+- Internet of Things (IoT)
+- Wireless Networks
+- Network Communications
+- Network Traffic Classification
+- STEM Education
+
+## 👩🏽‍🏫 What I Do
+- Teach and supervise undergraduate and postgraduate students
+- Conduct research in intelligent systems and networking technologies
+- Mentor students and early-career researchers
+- Collaborate on interdisciplinary STEM research projects
+
+## 🤝 Open to Collaboration
+I welcome collaborations in AI, Data Science, Networking, Cybersecurity, IoT, and STEM Education research.
+
+## 🌱 Professional Memberships
+- Ghana Science Association (GSA)
+- Women in STEM (WiSTEM)
